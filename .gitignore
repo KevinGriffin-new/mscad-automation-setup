@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Rig data (lives on the share, never committed)
+results/
+traces/
+*.jsonl
+*.log
+
+# Secrets — never commit credentials/passwords
+*.secret
+credentials.ps1
+*.pfx
+
+# Editor / OS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+nul
